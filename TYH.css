@@ -1,0 +1,54 @@
+/* พื้นหลังแบบไล่สีสดใสเพื่อให้เห็นเอฟเฟกต์กระจกชัดเจน */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at top left, #6366f1, transparent 45%),
+              radial-gradient(circle at bottom right, #ec4899, transparent 45%),
+              linear-gradient(135deg, #0f172a, #1e1b4b);
+  color: #f8fafc;
+}
+
+/* การ์ดกระจก (Glassmorphism Card) */
+.glass-card {
+  width: min(90vw, 380px);
+  padding: 2rem;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.35s ease;
+}
+
+/* เอฟเฟกต์ตอนเอาเมาส์ชี้ */
+.glass-card:hover {
+  transform: translateY(-8px) scale(1.015);
+  box-shadow: 0 28px 60px rgba(99, 102, 241, 0.28);
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+/* ปุ่มไล่สีแบบนุ่มนวล */
+.btn-glow {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #8b5cf6, #ec4899);
+  box-shadow: 0 8px 24px rgba(236, 72, 153, 0.35);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.btn-glow:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+  box-shadow: 0 12px 30px rgba(236, 72, 153, 0.5);
+}

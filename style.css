@@ -1,0 +1,392 @@
+/* ธีม A — ฟ้า/น้ำเงิน ให้เข้ากับแบนเนอร์ */
+:root {
+  --bg: #EEF4FB;
+  --bg-glow: #D6E7FB;
+  --surface: #FFFFFF;
+  --panel: #F5F8FD;
+  --border: #DBE5F1;
+  --text: #0F172A;
+  --text-muted: #475569;
+  --nav-text: #334155;
+  --primary: #1D4ED8;          /* ตัวอักษรขาวบนสีนี้ คอนทราสต์ 6.7:1 */
+  --on-primary: #FFFFFF;
+  --primary-soft: #E3EDFF;
+  --primary-soft-text: #1E40AF;
+  --mark-from: #2563EB;
+  --mark-to: #38BDF8;
+  --shadow: 0 1px 2px rgba(15, 23, 42, .05), 0 16px 40px -12px rgba(30, 64, 175, .18);
+}
+
+/* =========================================================
+   แบบร่างดีไซน์ใหม่ — เว็บ "การสร้างเว็บไซต์สำหรับธุรกิจดิจิทัล"
+   ใช้กับโครงตารางเดิมได้เลย ไม่ต้องรื้อ <table>
+   ไอคอน: Lucide (ISC License)
+   ========================================================= */
+
+:root {
+  --font-head: 'Prompt', 'Leelawadee UI', Tahoma, sans-serif;
+  --font-body: 'Sarabun', 'Leelawadee UI', Tahoma, sans-serif;
+
+  /* ไอคอนเมนู (ใช้เป็น mask → สีตามตัวอักษร) */
+  --i-home: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8'/%3E%3Cpath d='M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'/%3E%3C/svg%3E");
+  --i-network: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='16' y='16' width='6' height='6' rx='1'/%3E%3Crect x='2' y='16' width='6' height='6' rx='1'/%3E%3Crect x='9' y='2' width='6' height='6' rx='1'/%3E%3Cpath d='M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3'/%3E%3Cpath d='M12 12V8'/%3E%3C/svg%3E");
+  --i-code: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m18 16 4-4-4-4'/%3E%3Cpath d='m6 8-4 4 4 4'/%3E%3Cpath d='m14.5 4-5 16'/%3E%3C/svg%3E");
+  --i-layout: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect width='7' height='9' x='3' y='3' rx='1'/%3E%3Crect width='7' height='5' x='14' y='3' rx='1'/%3E%3Crect width='7' height='9' x='14' y='12' rx='1'/%3E%3Crect width='7' height='5' x='3' y='16' rx='1'/%3E%3C/svg%3E");
+  --i-palette: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='13.5' cy='6.5' r='.5' fill='black'/%3E%3Ccircle cx='17.5' cy='10.5' r='.5' fill='black'/%3E%3Ccircle cx='8.5' cy='7.5' r='.5' fill='black'/%3E%3Ccircle cx='6.5' cy='12.5' r='.5' fill='black'/%3E%3Cpath d='M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z'/%3E%3C/svg%3E");
+  /* โลโก้หน้าชื่อเว็บ (เส้นสีขาว) */
+  --i-globe: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20'/%3E%3Cpath d='M2 12h20'/%3E%3C/svg%3E");
+}
+
+/* ---------- พื้นฐาน ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+  background:
+    radial-gradient(1200px 480px at 50% -160px, var(--bg-glow), transparent 70%),
+    var(--bg);
+}
+
+img { max-width: 100%; }
+
+/* ---------- แถบชื่อเว็บด้านบน (<p> ตัวแรก) ---------- */
+body > p:first-child {
+  margin: 0 0 28px;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 1.125rem;
+  line-height: 1.4;
+  text-align: center;
+}
+body > p:first-child font { color: var(--text); }
+body > p:first-child::before {
+  content: "";
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  background:
+    var(--i-globe) center / 20px no-repeat,
+    linear-gradient(135deg, var(--mark-from), var(--mark-to));
+  box-shadow: 0 6px 14px -6px var(--mark-from);
+}
+
+/* ---------- กรอบหลัก (ตารางนอก) ---------- */
+body > table {
+  width: min(1060px, 100% - 48px);
+  margin: 0 auto 48px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+body > table > tbody > tr { height: auto; }
+body > table > tbody > tr > td {
+  padding: 16px;
+  border: 0;
+  vertical-align: top;
+  text-align: left;
+}
+
+/* แบนเนอร์ */
+body > table > tbody > tr:first-child > td { padding-bottom: 0; }
+body > table > tbody > tr:first-child img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+
+/* ช่องเมนูซ้าย */
+body > table > tbody > tr:nth-child(2) > td:first-child {
+  width: 248px;
+  padding-right: 0;
+}
+
+/* ช่องเนื้อหา */
+body > table > tbody > tr:nth-child(2) > td:last-child {
+  padding-left: 20px;
+  color: var(--text-muted);
+}
+body > table > tbody > tr:nth-child(2) > td:last-child > img {
+  display: block;
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--panel);
+}
+
+/* ---------- เมนู (ตารางด้านใน) ---------- */
+body > table table {
+  display: block;
+  width: auto;
+  margin: 0;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--panel);
+  position: sticky;           /* เลื่อนอ่านรูปยาว ๆ แล้วเมนูยังอยู่ */
+  top: 16px;
+}
+body > table table > tbody {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+body > table table tr,
+body > table table td {
+  display: block;
+  padding: 0;
+  border: 0;
+}
+body > table table a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-family: var(--font-head);
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.3;
+  color: var(--nav-text);
+  text-decoration: none;
+  transition: background-color .18s ease, color .18s ease, box-shadow .18s ease;
+}
+body > table table a::before {
+  content: "";
+  flex: none;
+  width: 20px;
+  height: 20px;
+  background-color: currentColor;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+          mask: var(--icon) center / contain no-repeat;
+}
+body > table table a[href="index.html"]   { --icon: var(--i-home); }
+body > table table a[href="lesson1.html"] { --icon: var(--i-network); }
+body > table table a[href="lesson2.html"] { --icon: var(--i-code); }
+body > table table a[href="lesson3.html"] { --icon: var(--i-layout); }
+body > table table a[href="lesson4.html"] { --icon: var(--i-palette); }
+
+@media (hover: hover) {
+  body > table table a:hover {
+    background: var(--primary-soft);
+    color: var(--primary-soft-text);
+  }
+}
+/* หน้าที่กำลังเปิดอยู่ */
+body > table table a[aria-current="page"] {
+  background: var(--primary);
+  color: var(--on-primary);
+  box-shadow: 0 8px 18px -8px var(--primary);
+}
+body > table table a:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* ---------- แท็บเล็ต ---------- */
+@media (max-width: 1023.98px) {
+  body > table > tbody > tr:nth-child(2) > td:first-child { width: 216px; }
+}
+
+/* ---------- มือถือ ---------- */
+@media (max-width: 767.98px) {
+  body > p:first-child {
+    margin-bottom: 12px;
+    padding: 10px 14px;
+    gap: 10px;
+    font-size: 1rem;
+  }
+  body > p:first-child::before {
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+    background-size: 17px, auto;
+  }
+
+  /* ตารางนอกเรียงลงเป็นแนวตั้ง */
+  body > table,
+  body > table > tbody,
+  body > table > tbody > tr,
+  body > table > tbody > tr > td {
+    display: block;
+    width: auto;
+  }
+  body > table {
+    margin: 0 12px 24px;
+    border-radius: 16px;
+  }
+  body > table > tbody > tr > td { padding: 10px; }
+  body > table > tbody > tr:first-child img { border-radius: 10px; }
+  body > table > tbody > tr:nth-child(2) > td:first-child {
+    width: auto;
+    padding-right: 10px;
+    padding-bottom: 0;
+  }
+  body > table > tbody > tr:nth-child(2) > td:last-child { padding-left: 10px; }
+  body > table > tbody > tr:nth-child(2) > td:last-child > img { border-radius: 10px; }
+
+  /* เมนูเป็นปุ่ม 2 คอลัมน์ ("หน้าหลัก" เต็มแถว) */
+  body > table table {
+    position: static;
+    padding: 8px;
+  }
+  body > table table > tbody {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  body > table table tr:first-child { grid-column: 1 / -1; }
+  body > table table a {
+    justify-content: center;
+    min-height: 48px;
+    padding: 10px 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
+}
+
+/* =========================================================
+   หน้าหลัก — การ์ดบทเรียน 4 หน่วย (index.html)
+   ========================================================= */
+:root {
+  --i-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14'/%3E%3Cpath d='m12 5 7 7-7 7'/%3E%3C/svg%3E");
+}
+.home-title {
+  margin: 2px 0 4px;
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 1.5rem;
+  line-height: 1.3;
+  color: var(--text);
+}
+.home-lead {
+  margin: 0 0 18px;
+  color: var(--text-muted);
+}
+.units {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
+  gap: 16px;
+}
+.unit {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+.unit-thumb {                 /* ใช้ส่วนบนของรูปบทเรียน (หัวเรื่อง) เป็นภาพปก */
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top;
+  background: var(--panel);
+  border-bottom: 1px solid var(--border);
+}
+.unit-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px 16px;
+}
+.unit-no {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-head);
+  font-weight: 500;
+  font-size: .875rem;
+  color: var(--primary);
+}
+.unit-no::before,
+.unit-go::after {
+  content: "";
+  flex: none;
+  background-color: currentColor;
+  -webkit-mask: var(--icon) center / contain no-repeat;
+          mask: var(--icon) center / contain no-repeat;
+}
+.unit-no::before { width: 18px; height: 18px; }
+.unit-name {
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 1.0625rem;
+  line-height: 1.45;
+  color: var(--text);
+}
+.unit-go {
+  margin-top: auto;            /* ดันลงล่างสุด การ์ดทุกใบจะเสมอกัน */
+  padding-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-head);
+  font-weight: 500;
+  font-size: .9375rem;
+  color: var(--primary);
+}
+.unit-go::after {
+  --icon: var(--i-arrow);
+  width: 16px;
+  height: 16px;
+  transition: transform .18s ease;
+}
+.unit[href="lesson1.html"] { --icon: var(--i-network); }
+.unit[href="lesson2.html"] { --icon: var(--i-code); }
+.unit[href="lesson3.html"] { --icon: var(--i-layout); }
+.unit[href="lesson4.html"] { --icon: var(--i-palette); }
+
+@media (hover: hover) {
+  .unit:hover {
+    border-color: var(--primary);
+    box-shadow: var(--shadow);
+    transform: translateY(-2px);
+  }
+  .unit:hover .unit-go::after { transform: translateX(3px); }
+}
+.unit:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+@media (max-width: 767.98px) {
+  .home-title { font-size: 1.25rem; }
+  .home-lead { margin-bottom: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .unit:hover,
+  .unit:hover .unit-go::after { transform: none; }
+}
